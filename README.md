@@ -44,6 +44,8 @@ MONGO_URI=mongodb+srv://<user>:<password>@cluster.mongodb.net/leave-tracker
 JWT_SECRET=your_jwt_secret_key
 NODE_ENV=development
 ```
+ i know it is confidential but it just for  logins
+MONGO_URI=mongodb+srv://sarveshdb_global:Sarsar%40098@sarveshcluster.zaf6xtu.mongodb.net/leave-tracker
 
 ### Run
 
